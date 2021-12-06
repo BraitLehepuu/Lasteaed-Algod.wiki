@@ -1,2 +1,2 @@
 BFS (Breath First Search) Pathfinding on pathfinding-algoritm, mis töötab järjekorra (queue) põhimõttel. Algoritm uurib järjekorras esimest ruutu, mille naaberruute kontrollitakse ning siis lisatakse järjekorra lõppu. Seejärel uuritakse järgmist ruutu järjekorras. Seda korratakse, kuni leitakse finiširuut. Seejärel saab salvestatud järjekorra põhjal kokku panna teekonna, mida järgides saab algusest lõppu.
-BFS Pathfinding leiab alati lühima tee stardi ja finiši vahel, kuid ei leia seda nii kiirelt kui leiavad mõned teised pathfinding-algoritmid (näiteks A*).
+BFS Pathfinding leiab alati lühima tee stardi ja finiši vahel, kuid ei leia seda nii kiirelt kui mõned teised pathfinding-algoritmid (näiteks A*).
